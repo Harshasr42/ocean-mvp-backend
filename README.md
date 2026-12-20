@@ -1,6 +1,8 @@
-# Ocean MVP Backend API
+# FastAPI backend
 
-FastAPI backend for the Ocean Data Platform.
+FastAPI service prototype for the marine data projects. This is the backend, not the dashboard.
+
+**Related repos:** [Integrated dashboard](https://github.com/Harshasr42/ocean-integrated-platform) · [Model training and tests](https://github.com/Harshasr42/ocean-mvp-streamlit) · [Earlier demo with mock storage](https://github.com/Harshasr42/-ocean-mvp-streamlit-demo)
 
 ## Features
 
